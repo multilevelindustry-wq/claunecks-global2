@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover services, products, artwork, digital downloads, community, apps, properties and jobs on Claunecks Global. Create a free account and connect directly.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#171d3c">
+<title>Claunecks Global | claunecks.com — Global Marketplace</title>
+<meta name="google-adsense-account" content="ca-pub-9884706884825746">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9884706884825746" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+:root{
+  --ink:#10172d;--muted:#68728a;--brand:#5148df;--brand2:#796cf4;--cyan:#42c7d8;
+  --paper:#f7f8fc;--line:#e8eaf3;--white:#fff;--dark:#11182f;
+  --shadow:0 22px 60px rgba(29,37,78,.10);--radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
+.page-wrap{width:min(1240px,calc(100% - 44px));margin:0 auto}
+#siteHeader{position:relative;z-index:20}
+.topbar{background:#151b36;color:#dfe4ff;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.06em}
+.site-header{width:min(1240px,calc(100% - 44px));margin:0 auto;min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1.4px;color:#252b54}
+.site-header nav{display:flex;align-items:center;gap:27px}
+.site-header nav a{font-size:13px;font-weight:700;color:#59627a;transition:.2s}
+.site-header nav a:hover{color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 20px;font-size:13px;font-weight:800;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(42,47,120,.15)}
+.btn.primary{color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand2))}
+.btn.outline{background:#fff;color:#30385e;border:1px solid #e2e5f2}
+.btn.secondary{background:#eef0ff;color:#4842bf}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin:18px auto 0;border-radius:34px;min-height:570px;padding:76px 6.5%;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;background:radial-gradient(circle at 85% 10%,rgba(94,93,255,.45),transparent 30%),linear-gradient(125deg,#141b3b 0%,#252e68 52%,#5148df 100%);color:#fff;box-shadow:0 28px 70px rgba(35,42,110,.2)}
+.hero:before{content:"";position:absolute;z-index:-1;width:500px;height:500px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-150px;top:-220px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 95px rgba(255,255,255,.02)}
+.hero-copy{max-width:620px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#8d8aff}
+.hero .eyebrow{color:#bfc5ff}
+.hero h1{font-size:clamp(42px,5.2vw,69px);line-height:1.04;letter-spacing:-.055em;margin:20px 0 20px;max-width:660px}
+.hero-copy>p{font-size:16px;line-height:1.85;color:#d9def7;max-width:580px;margin:0}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin:29px 0 23px}
+.hero .btn.primary{background:#fff;color:#3837a8}
+.hero .btn.outline{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.25);color:#fff}
+.trust-row{display:flex;gap:17px;flex-wrap:wrap;color:#cdd3f4;font-size:11px;font-weight:700}
+.hero-art{position:relative;min-height:390px;display:flex;align-items:center;justify-content:center}
+.hero-photo-main{width:78%;height:365px;object-fit:cover;border-radius:28px;border:7px solid rgba(255,255,255,.16);box-shadow:0 25px 65px rgba(0,0,0,.3);transform:rotate(2deg)}
+.hero-photo-small{position:absolute;width:37%;height:155px;object-fit:cover;border:6px solid #fff;border-radius:20px;box-shadow:var(--shadow)}
+.hero-photo-small.one{left:0;bottom:16px;transform:rotate(-8deg)}
+.hero-photo-small.two{right:0;top:15px;transform:rotate(7deg)}
+.hero-sticker{position:absolute;right:1%;bottom:5%;background:#fff;color:#262d59;padding:14px 18px;border-radius:17px;box-shadow:var(--shadow);font-size:12px;font-weight:900}
+.hero-sticker span{display:block;color:var(--brand);font-size:20px}
+.section{padding:88px 0}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.intro h2,.section-head h2{font-size:clamp(30px,3.4vw,45px);line-height:1.13;letter-spacing:-.04em;margin:13px 0 0}
+.intro>p,.section-head>p{color:var(--muted);font-size:15px;line-height:1.9;margin:0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:32px}
+.section-head>p{max-width:440px}
+.space-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.space-card{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;min-width:0;box-shadow:0 7px 25px rgba(29,37,78,.035);transition:transform .25s,box-shadow .25s,border-color .25s}
+.space-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d8d8ff}
+.space-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}
+.space-number{font-size:11px;font-weight:900;color:#9ba2b8;letter-spacing:.12em}
+.space-icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#f0efff;color:#5148df;font-size:20px}
+.space-card h3{font-size:19px;letter-spacing:-.03em;margin:17px 0 7px}
+.space-card>p{font-size:12px;line-height:1.75;color:var(--muted);min-height:64px;margin:0 0 14px}
+.space-card>a{display:inline-flex;font-size:12px;font-weight:900;color:var(--brand);margin-top:14px}
+.image-mosaic{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;height:106px;overflow:hidden;border-radius:13px}
+.image-mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.space-card:hover .image-mosaic img{transform:scale(1.06)}
+.image-mosaic img:nth-child(2),.image-mosaic img:nth-child(4){filter:saturate(.85)}
+.feature-section{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.feature-card{padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:.2s}
+.feature-card:hover{background:#f8f8ff;border-color:#d9d7ff;transform:translateY(-3px)}
+.pill{display:inline-flex;border-radius:99px;background:#f0efff;color:#5a51d8;padding:6px 10px;font-size:9px;font-weight:900;letter-spacing:.1em}
+.feature-card>b{display:block;margin:14px 0 5px;font-size:15px}
+.feature-card>p{margin:0;color:var(--muted);font-size:12px;line-height:1.75}
+.feature-banner{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin-top:35px;padding:18px;background:#f4f5ff;border-radius:24px}
+.feature-banner img{width:100%;height:240px;object-fit:cover;border-radius:17px}
+.feature-banner h3{font-size:26px;line-height:1.2;letter-spacing:-.04em;margin:12px 0}
+.feature-banner p{color:var(--muted);font-size:13px;line-height:1.8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps>div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:27px}
+.steps>div>b{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#eeedff;color:var(--brand);font-size:13px}
+.steps h3{font-size:18px;margin:17px 0 7px}
+.steps p{font-size:13px;color:var(--muted);margin:0;line-height:1.8}
+.cta-band{margin:0 0 80px;padding:48px 55px;border-radius:28px;background:linear-gradient(120deg,#222b63,#5148df);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px;overflow:hidden;position:relative}
+.cta-band:after{content:"C";position:absolute;right:22%;top:-90px;font-size:280px;font-weight:1000;color:rgba(255,255,255,.055);line-height:1}
+.cta-band>div,.cta-band>a{position:relative;z-index:1}
+.cta-band .eyebrow{color:#c5c8ff}
+.cta-band h2{font-size:clamp(27px,3vw,39px);line-height:1.15;letter-spacing:-.04em;margin:12px 0;max-width:650px}
+.cta-band p{color:#d9dcfa;font-size:12px;margin:0}
+.cta-band .btn{background:#fff;color:#3939a6;white-space:nowrap}
+.site-footer{background:#11182f;color:#fff;padding:58px max(22px,calc((100% - 1240px)/2)) 22px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px}
+.site-footer .logo{color:#fff}
+.site-footer p{max-width:300px;color:#aeb6d2;font-size:12px;line-height:1.8}
+.site-footer h4{font-size:12px;margin:7px 0 15px;color:#fff}
+.site-footer a:not(.logo){display:inline-block;color:#aeb6d2;font-size:12px;margin:4px 0;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:18px;color:#8993b4;font-size:10px}
+.empty{padding:25px;background:#fff;border:1px dashed #d8dced;border-radius:15px;color:var(--muted)}
+@media(max-width:1050px){
+ .space-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero{padding:60px 5%;min-height:530px}
+ .site-header nav{gap:15px}
+}
+@media(max-width:760px){
+ .page-wrap{width:min(100% - 28px,600px)}
+ .site-header{width:calc(100% - 28px);min-height:72px;flex-wrap:wrap;padding:14px 0}
+ .site-header nav{order:3;width:100%;overflow-x:auto;justify-content:flex-start;padding:4px 0 7px;gap:22px}
+ .site-header nav a{white-space:nowrap}
+ .nav-actions{margin-left:auto}
+ .nav-actions .btn{padding:10px 13px;font-size:11px}
+ .logo{font-size:22px}
+ .hero{grid-template-columns:1fr;gap:20px;padding:43px 25px 28px;border-radius:25px;margin-top:10px}
+ .hero h1{font-size:clamp(39px,11vw,56px)}
+ .hero-copy>p{font-size:14px}
+ .hero-art{min-height:285px}
+ .hero-photo-main{height:260px;width:72%}
+ .hero-photo-small{height:112px;width:34%;border-width:4px}
+ .hero-sticker{font-size:10px;padding:10px 13px;right:0}
+ .hero-sticker span{font-size:16px}
+ .trust-row{gap:10px;font-size:10px}
+ .section{padding:62px 0}
+ .intro{grid-template-columns:1fr;gap:16px}
+ .intro h2,.section-head h2{font-size:34px}
+ .section-head{display:block}
+ .section-head>p{margin-top:12px}
+ .space-grid{gap:12px}
+ .space-card{padding:14px;border-radius:17px}
+ .space-card h3{font-size:16px}
+ .space-card>p{font-size:11px;min-height:78px}
+ .image-mosaic{height:76px;gap:3px}
+ .space-icon{width:36px;height:36px}
+ .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .feature-card{padding:16px}
+ .feature-card>b{font-size:13px}
+ .feature-card>p{font-size:11px}
+ .feature-banner{grid-template-columns:1fr;padding:13px;gap:14px}
+ .feature-banner img{height:190px}
+ .feature-banner>div{padding:5px 7px 10px}
+ .steps{grid-template-columns:1fr;gap:12px}
+ .steps>div{padding:22px}
+ .cta-band{margin-bottom:55px;padding:32px 25px;display:block;border-radius:22px}
+ .cta-band .btn{margin-top:20px}
+ .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
+ .site-footer{padding:45px 22px 20px}
+}
+@media(max-width:420px){
+ .space-grid{grid-template-columns:1fr}
+ .space-card>p{min-height:0}
+ .image-mosaic{height:115px}
+ .feature-grid{grid-template-columns:1fr 1fr}
+ .hero .actions .btn{width:100%}
+ .trust-row{display:grid;grid-template-columns:1fr 1fr}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+</style>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main class="page-wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">ONE COMMUNITY · EIGHT OPPORTUNITIES</span>
+      <h1>Make your work, ideas and opportunities impossible to miss.</h1>
+      <p>One connected global marketplace for independent professionals, sellers, artists, readers, communities, app creators, property owners, employers and people looking for work.</p>
+      <div class="actions">
+        <a class="btn primary" href="register.html">Create your free account <span aria-hidden="true">→</span></a>
+        <a class="btn outline" href="#spaces">Explore the platform</a>
+      </div>
+      <div class="trust-row"><span>✓ Free membership</span><span>✓ Direct enquiries</span><span>✓ Eight connected spaces</span></div>
+    </div>
+    <div class="hero-art" aria-label="A glimpse of the Claunecks Global community">
+      <img class="hero-photo-main" src="https://picsum.photos/seed/claunecks-global-hero-main/640/420" alt="Creative workspace and global marketplace" fetchpriority="high">
+      <img class="hero-photo-small one" src="https://picsum.photos/seed/claunecks-global-hero-small-one/640/420" alt="Creative business owner at work" loading="lazy">
+      <img class="hero-photo-small two" src="https://picsum.photos/seed/claunecks-global-hero-small-two/640/420" alt="Modern products and design" loading="lazy">
+      <div class="hero-sticker"><span>08</span> ways to grow</div>
+    </div>
+  </section>
+
+  <section class="section intro">
+    <div><span class="eyebrow">WHY CLAUNECKS GLOBAL</span><h2>Your next customer, client or opportunity can start here.</h2></div>
+    <p>Whether you are selling a skill, a physical item, artwork or digital content, sharing knowledge, promoting an app, listing property or advertising a job, Claunecks Global gives you a place to present the details and connect directly. Create an account at no extra membership cost, choose the spaces that suit you and build your presence at your own pace.</p>
+  </section>
+
+  <section id="spaces" class="section">
+    <div class="section-head">
+      <div><span class="eyebrow">EXPLORE THE PLATFORM</span><h2>Eight spaces. One connected platform.</h2></div>
+      <p>Find what you need, share what you do and make meaningful connections. Choose a space to get started.</p>
+    </div>
+    <div class="space-grid">
+      
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">01 / 08</span><span class="space-icon" aria-hidden="true">✦</span></div>
+        <div class="image-mosaic" aria-label="Skills &amp; Services image gallery"><img src="https://picsum.photos/seed/claunecks-skills-1/640/420" alt="creative professional working at laptop" loading="lazy"><img src="https://picsum.photos/seed/claunecks-skills-2/640/420" alt="web developer coding on computer" loading="lazy"><img src="https://picsum.photos/seed/claunecks-skills-3/640/420" alt="professional photographer camera" loading="lazy"><img src="https://picsum.photos/seed/claunecks-skills-4/640/420" alt="designer drawing on tablet" loading="lazy"><img src="https://picsum.photos/seed/claunecks-skills-5/640/420" alt="business consultant meeting client" loading="lazy"></div>
+        <h3>Skills &amp; Services</h3>
+        <p>Offer professional services, packages and expertise to customers.</p>
+        <a href="modules/skills/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">02 / 08</span><span class="space-icon" aria-hidden="true">▣</span></div>
+        <div class="image-mosaic" aria-label="Marketplace image gallery"><img src="https://picsum.photos/seed/claunecks-items-1/640/420" alt="modern product display home goods" loading="lazy"><img src="https://picsum.photos/seed/claunecks-items-2/640/420" alt="fashion clothing boutique rack" loading="lazy"><img src="https://picsum.photos/seed/claunecks-items-3/640/420" alt="handmade leather accessories" loading="lazy"><img src="https://picsum.photos/seed/claunecks-items-4/640/420" alt="electronics headphones desk" loading="lazy"><img src="https://picsum.photos/seed/claunecks-items-5/640/420" alt="beauty skincare products flatlay" loading="lazy"></div>
+        <h3>Marketplace</h3>
+        <p>Sell physical products with photos, product options and variations.</p>
+        <a href="modules/items/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">03 / 08</span><span class="space-icon" aria-hidden="true">✿</span></div>
+        <div class="image-mosaic" aria-label="Artwork image gallery"><img src="https://picsum.photos/seed/claunecks-art-1/640/420" alt="artist painting canvas studio" loading="lazy"><img src="https://picsum.photos/seed/claunecks-art-2/640/420" alt="abstract colorful painting gallery" loading="lazy"><img src="https://picsum.photos/seed/claunecks-art-3/640/420" alt="ceramic handmade pottery" loading="lazy"><img src="https://picsum.photos/seed/claunecks-art-4/640/420" alt="digital artist drawing tablet" loading="lazy"><img src="https://picsum.photos/seed/claunecks-art-5/640/420" alt="sculpture art gallery" loading="lazy"></div>
+        <h3>Artwork</h3>
+        <p>Present original artwork, commissions and creative collections.</p>
+        <a href="modules/art/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">04 / 08</span><span class="space-icon" aria-hidden="true">⇩</span></div>
+        <div class="image-mosaic" aria-label="Books, Media &amp; Downloads image gallery"><img src="https://picsum.photos/seed/claunecks-downloads-1/640/420" alt="stack of books reading desk" loading="lazy"><img src="https://picsum.photos/seed/claunecks-downloads-2/640/420" alt="music recording studio microphone" loading="lazy"><img src="https://picsum.photos/seed/claunecks-downloads-3/640/420" alt="film camera cinema production" loading="lazy"><img src="https://picsum.photos/seed/claunecks-downloads-4/640/420" alt="online learning laptop notebook" loading="lazy"><img src="https://picsum.photos/seed/claunecks-downloads-5/640/420" alt="photography prints collection" loading="lazy"></div>
+        <h3>Books, Media &amp; Downloads</h3>
+        <p>Promote books, music, movies, photos, courses and downloadable files. Customers enquire directly on WhatsApp.</p>
+        <a href="modules/downloads/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">05 / 08</span><span class="space-icon" aria-hidden="true">◎</span></div>
+        <div class="image-mosaic" aria-label="Community image gallery"><img src="https://picsum.photos/seed/claunecks-community-1/640/420" alt="friends community discussion cafe" loading="lazy"><img src="https://picsum.photos/seed/claunecks-community-2/640/420" alt="people collaborating around table" loading="lazy"><img src="https://picsum.photos/seed/claunecks-community-3/640/420" alt="creative workshop group discussion" loading="lazy"><img src="https://picsum.photos/seed/claunecks-community-4/640/420" alt="community event audience" loading="lazy"><img src="https://picsum.photos/seed/claunecks-community-5/640/420" alt="people sharing ideas meeting" loading="lazy"></div>
+        <h3>Community</h3>
+        <p>Share ideas, stories and content with views, likes and comments.</p>
+        <a href="modules/community/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">06 / 08</span><span class="space-icon" aria-hidden="true">⌘</span></div>
+        <div class="image-mosaic" aria-label="App Discovery image gallery"><img src="https://picsum.photos/seed/claunecks-apps-1/640/420" alt="smartphone app interface desk" loading="lazy"><img src="https://picsum.photos/seed/claunecks-apps-2/640/420" alt="mobile phone technology workspace" loading="lazy"><img src="https://picsum.photos/seed/claunecks-apps-3/640/420" alt="software developer dual monitors" loading="lazy"><img src="https://picsum.photos/seed/claunecks-apps-4/640/420" alt="person using phone outdoors" loading="lazy"><img src="https://picsum.photos/seed/claunecks-apps-5/640/420" alt="digital product dashboard laptop" loading="lazy"></div>
+        <h3>App Discovery</h3>
+        <p>Showcase mobile, desktop and web apps to people looking for useful tools.</p>
+        <a href="modules/apps/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">07 / 08</span><span class="space-icon" aria-hidden="true">⌂</span></div>
+        <div class="image-mosaic" aria-label="Property for Sale image gallery"><img src="https://picsum.photos/seed/claunecks-property-1/640/420" alt="modern luxury house exterior" loading="lazy"><img src="https://picsum.photos/seed/claunecks-property-2/640/420" alt="contemporary apartment interior" loading="lazy"><img src="https://picsum.photos/seed/claunecks-property-3/640/420" alt="green residential land plot" loading="lazy"><img src="https://picsum.photos/seed/claunecks-property-4/640/420" alt="modern commercial office building" loading="lazy"><img src="https://picsum.photos/seed/claunecks-property-5/640/420" alt="beautiful home living room" loading="lazy"></div>
+        <h3>Property for Sale</h3>
+        <p>Showcase homes, land, commercial spaces and investment properties.</p>
+        <a href="modules/property/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="space-card">
+        <div class="space-top"><span class="space-number">08 / 08</span><span class="space-icon" aria-hidden="true">↗</span></div>
+        <div class="image-mosaic" aria-label="Jobs &amp; Work Opportunities image gallery"><img src="https://picsum.photos/seed/claunecks-jobs-1/640/420" alt="professional job interview office" loading="lazy"><img src="https://picsum.photos/seed/claunecks-jobs-2/640/420" alt="team working modern office" loading="lazy"><img src="https://picsum.photos/seed/claunecks-jobs-3/640/420" alt="person working laptop cafe" loading="lazy"><img src="https://picsum.photos/seed/claunecks-jobs-4/640/420" alt="construction worker hard hat site" loading="lazy"><img src="https://picsum.photos/seed/claunecks-jobs-5/640/420" alt="career planning notebook laptop" loading="lazy"></div>
+        <h3>Jobs &amp; Work Opportunities</h3>
+        <p>Find available jobs, gigs, contracts and work opportunities. Contact the employer or opportunity uploader directly.</p>
+        <a href="modules/jobs/index.html">Explore this space <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section feature-section">
+    <div class="section-head">
+      <div><span class="eyebrow">BUILT TO HELP YOU MOVE FORWARD</span><h2>Everything you need to show up and connect.</h2></div>
+      <p>Simple tools for people who want to showcase something, find something or connect with someone.</p>
+    </div>
+    <div class="feature-grid"><article class="feature-card"><span class="pill">FEATURE 01</span><b>One account</b><p>Use one profile to participate in all eight spaces.</p></article><article class="feature-card"><span class="pill">FEATURE 02</span><b>Your own storefront</b><p>Build a dedicated page to display your products or portfolio.</p></article><article class="feature-card"><span class="pill">FEATURE 03</span><b>Direct enquiries</b><p>Let customers contact you using WhatsApp or your chosen social channel.</p></article><article class="feature-card"><span class="pill">FEATURE 04</span><b>Global reach</b><p>Add your country, city and currency to help visitors understand your offer.</p></article><article class="feature-card"><span class="pill">FEATURE 05</span><b>Image galleries</b><p>Upload multiple photos and present your work clearly.</p></article><article class="feature-card"><span class="pill">FEATURE 06</span><b>Search and filters</b><p>Help visitors narrow listings by keyword and category.</p></article><article class="feature-card"><span class="pill">FEATURE 07</span><b>SEO landing pages</b><p>Generate title-based listing pages and sitemap files.</p></article><article class="feature-card"><span class="pill">FEATURE 08</span><b>Seller dashboard</b><p>Track your published listings and profile.</p></article><article class="feature-card"><span class="pill">FEATURE 09</span><b>Community engagement</b><p>Publish posts and collect likes, views and comments.</p></article><article class="feature-card"><span class="pill">FEATURE 10</span><b>Saved listings</b><p>Allow visitors to bookmark opportunities for later.</p></article><article class="feature-card"><span class="pill">FEATURE 11</span><b>Admin moderation</b><p>Review reports, listings and member activity.</p></article><article class="feature-card"><span class="pill">FEATURE 12</span><b>Mobile-first design</b><p>Use the platform on phones, tablets and computers.</p></article><article class="feature-card"><span class="pill">FEATURE 13</span><b>WhatsApp enquiry templates</b><p>Include the item name and listing reference in enquiries.</p></article><article class="feature-card"><span class="pill">FEATURE 14</span><b>Product variations</b><p>Describe size, colour, model and other options.</p></article><article class="feature-card"><span class="pill">FEATURE 15</span><b>Job details</b><p>Show role, type, location and application contact.</p></article><article class="feature-card"><span class="pill">FEATURE 16</span><b>Property details</b><p>Present location, property type and key features.</p></article><article class="feature-card"><span class="pill">FEATURE 17</span><b>App discovery</b><p>Provide app information, screenshots and official download links.</p></article><article class="feature-card"><span class="pill">FEATURE 18</span><b>Secure digital enquiries</b><p>No checkout required for downloads in this version.</p></article><article class="feature-card"><span class="pill">FEATURE 19</span><b>Country and currency</b><p>Use regional details on listings and profiles.</p></article><article class="feature-card"><span class="pill">FEATURE 20</span><b>Shareable pages</b><p>Share public listing URLs across social platforms.</p></article></div>
+    <div class="feature-banner">
+      <img src="https://picsum.photos/seed/claunecks-global-feature-workspace/640/420" alt="A bright creative workspace" loading="lazy">
+      <div><span class="eyebrow">YOUR PROFILE, YOUR POSSIBILITIES</span><h3>Bring your ideas together in one place.</h3><p>Create a profile, publish your listings and make it easier for interested people to reach you. Your Claunecks Global journey starts with one free account.</p><a class="btn primary" href="register.html">Join Claunecks Global →</a></div>
+    </div>
+  </section>
+
+  <section class="section how">
+    <div class="section-head"><div><span class="eyebrow">GET STARTED</span><h2>Three simple steps.</h2></div><p>Set up your presence in minutes and start connecting with the right people.</p></div>
+    <div class="steps">
+      <div><b>01</b><h3>Create your profile</h3><p>Add your name, country, contact channels and preferred currency.</p></div>
+      <div><b>02</b><h3>Publish your opportunity</h3><p>Upload your service, product, creative work, post, app, property or job.</p></div>
+      <div><b>03</b><h3>Connect directly</h3><p>Visitors can explore public listings and contact you using the details you provide.</p></div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div><span class="eyebrow">YOUR IDEAS BELONG OUT THERE</span><h2>Start building your Claunecks Global presence today.</h2><p>Free membership. Some external providers may charge their own service fees.</p></div>
+    <a class="btn" href="register.html">Join free <span aria-hidden="true">→</span></a>
+    <a class="btn" href="blogs/index.html">Explore the blog</a>
+  </section>
+</main>
+<div id="siteFooter"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
